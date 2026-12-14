@@ -1,5 +1,7 @@
-<h1 align="center">Yim Lemeng</h1>
-<h3 align="center">Backend & Desktop Application Developer</h3>
+<h1 align="center">
+  Yim Lemeng<br>
+  <sub>Backend & Desktop Application Developer</sub>
+</h1>
 
 <p align="center">
   Third-year IT student at Build Bright University, Phnom Penh.<br>
