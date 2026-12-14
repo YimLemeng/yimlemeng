@@ -9,8 +9,6 @@
 ---
 
 ## 🛠 Skills
-
-## 🛠 Skills
 - **Backend:** Java, Spring Boot, REST APIs, OOP
 - **Desktop:** C#, .NET Windows Forms, ADO.NET
 - **Database:** PostgreSQL, SQL Server
