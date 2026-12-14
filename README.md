@@ -21,19 +21,25 @@
 ### HR & Payroll System
 Web-based HR system with attendance, leave approval, payroll calculation
 and role-based access control.
+
 **Tech:** Spring Boot, React JS, PostgreSQL, Redis, JWT
+
 [💻 Source Code](https://github.com/YimLemeng/HR-payroll-system.git) | [🌐 Live Demo](https://hr-payroll.yimlemeng.workers.dev/)
 
 ### Banking System
 Core banking web application with transaction processing and
 role-based security.
+
 **Tech:** Spring Boot, React JS, PostgreSQL, Flyway, JWT
+
 [💻 Source Code](https://github.com/YimLemeng/Banking-system.git) | [🌐 Live Demo](https://banking-system.yimlemeng.workers.dev/)
 
 ### School Management System
 Academic management system with course enrollment and role-based
 access control.
+
 **Tech:** Spring Boot, React JS, PostgreSQL, Flyway, Spring Security
+
 [💻 Source Code](https://github.com/YimLemeng/School-management-system.git) | [🌐 Live Demo](https://school-management-system-web.yimlemeng.workers.dev/)
 
 ## 📫 Contact
