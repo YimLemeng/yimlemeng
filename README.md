@@ -1,8 +1,14 @@
-# Hi, I'm Yim Lemeng 👋
+<h1 align="center">Yim Lemeng</h1>
+<h3 align="center">Backend & Desktop Application Developer</h3>
 
-Year 3 IT student at Build Bright University, focusing on backend
-and desktop application development. Looking for a Software Developer
-internship.
+<p align="center">
+  Third-year IT student at Build Bright University, Phnom Penh.<br>
+  Open to Software Developer internship opportunities.
+</p>
+
+---
+
+## 🛠 Skills
 
 ## 🛠 Skills
 - **Backend:** Java, Spring Boot, REST APIs, OOP
